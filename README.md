@@ -2,6 +2,8 @@
 
 Animated 3D beach background for websites, with waves, palm trees, and day, evening and night modes. Built with three.js.
 
+**Live demo:** https://3d-beach-scene.vercel.app
+
 ## Plain HTML
 
 Copy `beach-scene.js` to your site, then add:
