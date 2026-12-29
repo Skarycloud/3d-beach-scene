@@ -1,0 +1,11 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D beach scene</title>
+<style>body{margin:0}#scene{width:100%;height:100vh}</style>
+<div id="scene"></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+  import { createBeachScene } from './beach-scene.js';
+  createBeachScene(document.getElementById('scene'), { mood: 'evening' });
+</script>

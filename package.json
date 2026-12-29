@@ -1,0 +1,12 @@
+{
+  "name": "3d-beach-scene",
+  "version": "1.0.0",
+  "description": "Animated 3D beach background for websites, with waves, palm trees, and day, evening and night modes",
+  "type": "module",
+  "exports": { ".": "./beach-scene.js", "./react": "./react.jsx" },
+  "files": ["beach-scene.js", "react.jsx"],
+  "repository": { "type": "git", "url": "git+https://github.com/Skarycloud/3d-beach-scene.git" },
+  "keywords": ["three.js", "webgl", "beach", "background", "react", "nextjs"],
+  "peerDependencies": { "three": "0.160.0", "react": ">=18" },
+  "peerDependenciesMeta": { "react": { "optional": true } }
+}
